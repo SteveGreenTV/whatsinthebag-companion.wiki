@@ -2,6 +2,8 @@
 
 An offline, read-only view of saved bags, Character Banks and the Warband Bank. These screenshots were captured on November 7, 2026. Select a preview to open the original image at full resolution.
 
+The companion reads snapshots created by the [What's in the bag? WoW addon on CurseForge](https://www.curseforge.com/wow/addons/whats-in-the-bag). Install the addon in Retail WoW to create your snapshots; the companion is the separate desktop viewer.
+
 ## Warband Bank
 
 [![Warband Bank with item names, category navigation and subcategory headings][warband-bank]][warband-bank]
