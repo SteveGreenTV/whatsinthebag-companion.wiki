@@ -1,10 +1,10 @@
 # WITB Companion Screenshots
 
-An offline, read-only view of saved bags, Character Banks and the Warband Bank. These screenshots were captured on November 7, 2026. Select a preview to open the original image at full resolution.
+An offline, read-only view of saved bags, Character Banks and the Warband Bank. These screenshots were captured on November 9, 2026. Select a preview to open the original image at full resolution.
 
 The companion reads snapshots created by the [What's in the bag? WoW addon on CurseForge](https://www.curseforge.com/wow/addons/whats-in-the-bag). Install the addon in Retail WoW to create your snapshots; the companion is the separate desktop viewer.
 
-## Warband Bank
+## Warband Bank and Category Navigation
 
 [![Warband Bank with item names, category navigation and subcategory headings][warband-bank]][warband-bank]
 
@@ -29,30 +29,36 @@ The companion reads snapshots created by the [What's in the bag? WoW addon on Cu
 | [![View menu with category, subcategory and item-name visibility enabled][view-menu]][view-menu] | [![Compact icon-only grid with all three View options disabled][icon-only-view]][icon-only-view] |
 | Choose which labels and headings are visible. | Hide labels for a denser item grid; stack counts remain visible. |
 
-| Item Names Only | Subcategory Headings |
+| Item Names Only | Subcategory Headings and Names |
 | --- | --- |
 | [![Item names visible with category and subcategory headings hidden][item-names-only]][item-names-only] | [![Subcategory headings and item names visible with category headings hidden][subcategory-view]][subcategory-view] |
 | Display item names without category or subcategory headings. | Retain subcategory grouping while hiding category headings. |
 
-## Category View and Startup
-
-| Category Visibility | Before Loading a Snapshot |
+| Subcategory Headings, Icon-Only View | |
 | --- | --- |
-| [![Category visibility enabled together with subcategory headings and item names][category-view]][category-view] | [![Initial companion window before a snapshot has been loaded][startup]][startup] |
-| Category, subcategory and item-name visibility can be selected independently. | The companion starts without a loaded snapshot. |
+| [![Subcategory headings with item names hidden][subcategory-icons]][subcategory-icons] | |
+| Keep subcategory grouping while hiding item names. | |
+
+## Startup and Account Selection
+
+| Before Loading a Snapshot | Account Discovered |
+| --- | --- |
+| [![Initial companion window before a snapshot has been loaded][startup]][startup] | [![Game folder selected and account discovered before choosing a character][account-ready]][account-ready] |
+| The companion starts without a loaded snapshot. | Select an account after choosing a game folder, then choose a character. |
 
 Item details come from saved snapshots, not live WoW data. Items are read-only. Exported client artwork supplies the item icons locally; the gallery contains screenshots, not a texture export.
 
 [Download the Windows companion](https://github.com/SteveGreenTV/whatsinthebag-companion/releases) | [Usage and local builds](https://github.com/SteveGreenTV/whatsinthebag-companion#readme)
 
-[warband-bank]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-warband-bank.png
-[multiple-windows]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-multiple-windows.png
-[alts-menu]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-alts-menu.png
-[search-help]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-search-help.png
-[quick-filters]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-quick-filters.png
-[view-menu]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-view-menu.png
-[icon-only-view]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-icon-only-view.png
-[item-names-only]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-item-names-only.png
-[subcategory-view]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-subcategory-view.png
-[category-view]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-category-view.png
-[startup]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-07-startup.png
+[warband-bank]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-warband-bank.png
+[multiple-windows]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-multiple-windows.png
+[alts-menu]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-alts-menu.png
+[search-help]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-search-help.png
+[quick-filters]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-quick-filters.png
+[view-menu]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-view-menu.png
+[icon-only-view]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-icon-only-view.png
+[item-names-only]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-item-names-only.png
+[subcategory-view]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-subcategory-view.png
+[subcategory-icons]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-subcategory-icons.png
+[startup]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-startup.png
+[account-ready]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-account-ready.png
