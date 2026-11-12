@@ -1,8 +1,28 @@
 # WITB Companion Screenshots
 
-An offline, read-only view of saved bags, Character Banks and the Warband Bank. These screenshots were captured on November 9, 2026. Select a preview to open the original image at full resolution.
+An offline, read-only view of saved bags, Character Banks and the Warband Bank. Select a preview to open the original image at full resolution.
 
 The companion reads snapshots created by the [What's in the bag? WoW addon on CurseForge](https://www.curseforge.com/wow/addons/whats-in-the-bag). Install the addon in Retail WoW to create your snapshots; the companion is the separate desktop viewer.
+
+## 0.6.0 Preview
+
+These screenshots were captured on November 12, 2026.
+
+| Equipment Filter | Sort by Item Level |
+| --- | --- |
+| [![Equipment filter enabled with equipment slots in the category list][equipment-filter]][equipment-filter] | [![View menu with item-level sorting enabled][item-level-sort]][item-level-sort] |
+| Filter saved equipment and browse it by slot. | Enable item-level sorting in the View menu. |
+
+| Alts Item Search | Item Totals |
+| --- | --- |
+| [![Alts menu showing characters with matching items and highlighted Bags and Bank buttons][alts-search]][alts-search] | [![Item tooltip showing per-character, Warband and overall counts][item-totals-relic]][item-totals-relic] |
+| Find characters with a matching item in their Bags or Bank. | Hover an item to see its saved counts across characters and the Warband Bank. |
+
+[![A tradeskill item tooltip showing per-character, Warband and overall counts][item-totals-tradeskill]][item-totals-tradeskill]
+
+## Earlier Screenshots
+
+The following screenshots were captured on November 9, 2026.
 
 ## Warband Bank and Category Navigation
 
@@ -50,6 +70,11 @@ Item details come from saved snapshots, not live WoW data. Items are read-only. 
 
 [Download the Windows companion](https://github.com/SteveGreenTV/whatsinthebag-companion/releases) | [Usage and local builds](https://github.com/SteveGreenTV/whatsinthebag-companion#readme)
 
+[equipment-filter]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-equipment-filter.png
+[item-level-sort]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-item-level-sort.png
+[alts-search]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-alts-search.png
+[item-totals-relic]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-item-totals-relic.png
+[item-totals-tradeskill]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-item-totals-tradeskill.png
 [warband-bank]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-warband-bank.png
 [multiple-windows]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-multiple-windows.png
 [alts-menu]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-09-alts-menu.png
