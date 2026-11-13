@@ -4,9 +4,9 @@ An offline, read-only view of saved bags, Character Banks and the Warband Bank. 
 
 The companion reads snapshots created by the [What's in the bag? WoW addon on CurseForge](https://www.curseforge.com/wow/addons/whats-in-the-bag). Install the addon in Retail WoW to create your snapshots; the companion is the separate desktop viewer.
 
-## 0.6.0 Preview
+## WITB Companion 0.6.0
 
-These screenshots were captured on November 12, 2026.
+These 0.6.0 screenshots were captured on November 12, 2026. [Download the release](https://github.com/SteveGreenTV/whatsinthebag-companion/releases/tag/v0.6.0).
 
 | Equipment Filter | Sort by Item Level |
 | --- | --- |
@@ -68,7 +68,7 @@ The following screenshots were captured on November 9, 2026.
 
 Item details come from saved snapshots, not live WoW data. Items are read-only. Exported client artwork supplies the item icons locally; the gallery contains screenshots, not a texture export.
 
-[Download the Windows companion](https://github.com/SteveGreenTV/whatsinthebag-companion/releases) | [Usage and local builds](https://github.com/SteveGreenTV/whatsinthebag-companion#readme)
+[Download WITB Companion 0.6.0](https://github.com/SteveGreenTV/whatsinthebag-companion/releases/tag/v0.6.0) | [Usage and local builds](https://github.com/SteveGreenTV/whatsinthebag-companion#readme)
 
 [equipment-filter]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-equipment-filter.png
 [item-level-sort]: https://raw.githubusercontent.com/wiki/SteveGreenTV/whatsinthebag-companion/images/companion-2026-11-12-item-level-sort.png
